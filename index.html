@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crumb &amp; Co. Home Bakery | Fresh Cakes, Order on WhatsApp</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="navbar">
+        <a href="#" class="logo">Crumb<span>&amp;</span>Co.</a>
+        <nav>
+            <a href="#menu">Menu</a>
+            <a href="#custom">Custom Cakes</a>
+            <a href="#info">FAQ &amp; Reviews</a>
+            <a href="#menu" class="nav-cta">Order Now</a>
+        </nav>
+        <button class="menu-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <span class="eyebrow">Home bakery · Baked to order</span>
+            <h1>Fresh cakes, ready when you are.</h1>
+            <p class="hero-text">Pick your treats, tap once, and send your order straight to our WhatsApp. No forms, no waiting for replies.</p>
+            <div class="hero-buttons">
+                <a href="#menu" class="btn">Browse the Menu</a>
+                <a href="#custom" class="btn btn-outline">Custom Cakes</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="trust">
+        <div class="trust-item"><strong>Baked fresh</strong><span>Made to order, never stored</span></div>
+        <div class="trust-item"><strong>Order in a tap</strong><span>Sent straight to WhatsApp</span></div>
+        <div class="trust-item"><strong>City delivery</strong><span>Next-day slots available</span></div>
+    </section>
+
+    <section id="menu" class="section menu">
+        <span class="eyebrow">Our Menu</span>
+        <h2>Baked with care</h2>
+        <p class="section-intro">Add what you like to your basket, then send your order on WhatsApp.</p>
+        <button type="button" class="help-pill" id="help-open">How to order</button>
+
+        <div class="product-grid">
+
+            <article class="product" data-id="choc-cake" data-name="Chocolate Fudge Cake (1 lb)" data-price="1800">
+                <img src="images/cake1.jpg" alt="Chocolate fudge cake">
+                <div class="product-body">
+                    <h3>Chocolate Fudge Cake</h3>
+                    <p>Rich, moist layers with silky fudge frosting. 1 lb.</p>
+                    <div class="product-foot">
+                        <span class="price">Rs 1,800</span>
+                        <button class="add-btn" type="button">Add</button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="product" data-id="velvet-cake" data-name="Red Velvet Cake (1 lb)" data-price="2000">
+                <img src="images/cake2.jpg" alt="Red velvet cake with cream cheese frosting">
+                <div class="product-body">
+                    <h3>Red Velvet Cake</h3>
+                    <p>Soft crumb with cream cheese frosting. 1 lb.</p>
+                    <div class="product-foot">
+                        <span class="price">Rs 2,000</span>
+                        <button class="add-btn" type="button">Add</button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="product" data-id="cheesecake" data-name="Lotus Cheesecake (1 lb)" data-price="2400">
+                <img src="images/cheesecake.jpg" alt="Lotus biscoff cheesecake">
+                <div class="product-body">
+                    <h3>Lotus Cheesecake</h3>
+                    <p>Creamy, caramelized, and chilled overnight. 1 lb.</p>
+                    <div class="product-foot">
+                        <span class="price">Rs 2,400</span>
+                        <button class="add-btn" type="button">Add</button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="product" data-id="cupcakes" data-name="Cupcakes (box of 6)" data-price="1200">
+                <img src="images/cupcakes.jpg" alt="Box of frosted cupcakes">
+                <div class="product-body">
+                    <h3>Cupcake Box</h3>
+                    <p>Six cupcakes in assorted flavors.</p>
+                    <div class="product-foot">
+                        <span class="price">Rs 1,200</span>
+                        <button class="add-btn" type="button">Add</button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="product" data-id="brownies" data-name="Fudgy Brownies (box of 6)" data-price="1100">
+                <img src="images/brownies.jpg" alt="Fudgy chocolate brownies">
+                <div class="product-body">
+                    <h3>Fudgy Brownies</h3>
+                    <p>Dense, gooey chocolate brownies. Box of 6.</p>
+                    <div class="product-foot">
+                        <span class="price">Rs 1,100</span>
+                        <button class="add-btn" type="button">Add</button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="product" data-id="cookies" data-name="Chocolate Chip Cookies (box of 8)" data-price="900">
+                <img src="images/cookies.jpg" alt="Chocolate chip cookies">
+                <div class="product-body">
+                    <h3>Chocolate Chip Cookies</h3>
+                    <p>Crisp edges, soft centers. Box of 8.</p>
+                    <div class="product-foot">
+                        <span class="price">Rs 900</span>
+                        <button class="add-btn" type="button">Add</button>
+                    </div>
+                </div>
+            </article>
+
+        </div>
+    </section>
+
+    <section id="custom" class="section custom">
+        <div class="custom-inner">
+            <img src="images/custom.jpg" alt="Decorated custom birthday cake">
+            <div class="custom-text">
+                <span class="eyebrow">Custom Cakes</span>
+                <h2>Something made just for you</h2>
+                <p class="section-intro">Birthdays, weddings, and surprises. Tell us your idea and we'll reply with a design and a quote.</p>
+
+                <form class="custom-form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+                    <div class="form-group">
+                        <label for="cname">Your name</label>
+                        <input type="text" id="cname" name="name" placeholder="Your name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="cphone">Phone / WhatsApp</label>
+                        <input type="tel" id="cphone" name="phone" placeholder="03XX XXXXXXX" required>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="cdate">Date needed</label>
+                            <input type="date" id="cdate" name="date" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="csize">Size</label>
+                            <select id="csize" name="size" required>
+                                <option value="">Choose</option>
+                                <option>1 to 2 lb</option>
+                                <option>3 to 4 lb</option>
+                                <option>5 lb or more</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="cnotes">Your idea</label>
+                        <textarea id="cnotes" name="idea" rows="3" placeholder="Flavor, colors, message on the cake..."></textarea>
+                    </div>
+                    <button type="submit" class="btn">Request a Quote</button>
+                    <p class="form-note">Demo form for a fictional bakery.</p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <section id="info" class="section info">
+        <span class="eyebrow">Good to Know</span>
+        <h2>Everything you need</h2>
+
+        <div class="info-tabs" role="tablist">
+            <button class="info-tab active" role="tab" aria-selected="true" data-tab="panel-faq">FAQ</button>
+            <button class="info-tab" role="tab" aria-selected="false" data-tab="panel-delivery">Delivery &amp; Payment</button>
+            <button class="info-tab" role="tab" aria-selected="false" data-tab="panel-reviews">Reviews</button>
+        </div>
+
+        <div class="info-panel active" id="panel-faq" role="tabpanel">
+            <div class="info-card">
+                <h3>How much notice do you need?</h3>
+                <p>Cupcakes, brownies, and cookies need 1 day. Cakes need 2 days. Custom cakes need at least 4 days.</p>
+            </div>
+            <div class="info-card">
+                <h3>Can you make eggless cakes?</h3>
+                <p>Ask us on WhatsApp and we'll tell you what's possible for your order.</p>
+            </div>
+            <div class="info-card">
+                <h3>Can I change my order?</h3>
+                <p>Yes, until we confirm your baking slot. Message us as soon as you can.</p>
+            </div>
+            <div class="info-card">
+                <h3>How should I store my cake?</h3>
+                <p>Keep cream and cheesecake desserts chilled, and enjoy within 2 to 3 days.</p>
+            </div>
+        </div>
+
+        <div class="info-panel" id="panel-delivery" role="tabpanel">
+            <div class="info-card">
+                <h3>Delivery</h3>
+                <p>We deliver within the city. Charges depend on your area and are confirmed on WhatsApp.</p>
+            </div>
+            <div class="info-card">
+                <h3>Pickup</h3>
+                <p>Prefer to collect? We'll share the pickup address when your order is confirmed.</p>
+            </div>
+            <div class="info-card">
+                <h3>Payment</h3>
+                <p>Payment details are shared when we confirm your order.</p>
+            </div>
+        </div>
+
+        <div class="info-panel" id="panel-reviews" role="tabpanel">
+            <div class="info-card">
+                <p class="stars">★★★★★</p>
+                <p>"The red velvet was perfect and arrived right on time."</p>
+                <p class="review-author">Sample review · Ayesha</p>
+            </div>
+            <div class="info-card">
+                <p class="stars">★★★★★</p>
+                <p>"Ordering on WhatsApp was so easy. Everything was ready in one message."</p>
+                <p class="review-author">Sample review · Hamza</p>
+            </div>
+            <div class="info-card">
+                <p class="stars">★★★★★</p>
+                <p>"Our custom birthday cake looked even better than the picture."</p>
+                <p class="review-author">Sample review · Sana</p>
+            </div>
+        </div>
+    </section>
+    
+    <section id="contact" class="section contact">
+        <span class="eyebrow">Get in Touch</span>
+        <h2>Questions? Message us</h2>
+        <div class="contact-buttons">
+            <a href="https://wa.me/92XXXXXXXXXX?text=Hi%2C%20I%20have%20a%20question" class="btn">WhatsApp</a>
+            <a href="https://instagram.com/" class="btn btn-outline">Instagram</a>
+        </div>
+        <p class="contact-meta">Open daily 10 AM to 9 PM · Delivery across the city</p>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Crumb &amp; Co. Home Bakery. Demo website by <a href="https://bytelab-builds.github.io/">Byte Lab Builds</a>. Not a real business.</p>
+        <p><a href="https://bytelab-builds.github.io/">&larr; Back to portfolio</a></p>
+    </footer>
+
+    <!-- Basket -->
+    <button class="cart-fab" id="cart-open" aria-label="Open your basket"><b>+</b><span id="cart-count">0</span></button>
+    <div class="cart-backdrop" id="cart-backdrop"></div>
+
+    <aside class="cart" id="cart" aria-hidden="true">
+        <div class="cart-head">
+            <h3>Your Order</h3>
+            <button id="cart-close" aria-label="Close basket">✕</button>
+        </div>
+
+        <details class="cart-help" id="cart-help">
+        <summary><span class="help-icon">?</span> Need help ordering?</summary>
+            <ol>
+                <li>Tap <b>Add</b> on anything you like.</li>
+                <li>Enter your name and delivery area below.</li>
+                <li>Tap <b>Send Order on WhatsApp</b>. Your basket becomes a ready message.</li>
+                <li>We confirm timing and delivery on WhatsApp.</li>
+            </ol>
+        </details>
+
+        <ul class="cart-items" id="cart-items"></ul>
+        <p class="cart-empty" id="cart-empty">Your basket is empty. Add something tasty!</p>
+
+        <div class="cart-foot">
+            <div class="cart-total"><span>Total</span><strong id="cart-total">Rs 0</strong></div>
+            <div class="form-group">
+                <label for="cust-name">Your name</label>
+                <input type="text" id="cust-name" placeholder="Your name">
+            </div>
+            <div class="form-group">
+                <label for="cust-area">Delivery area</label>
+                <input type="text" id="cust-area" placeholder="e.g. Satellite Town">
+            </div>
+            <a href="#" class="btn" id="send-order">Send Order on WhatsApp</a>
+        </div>
+    </aside>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
